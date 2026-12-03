@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+models/*.onnx
+models/*.json
+recordings/*.wav
+mom_output/*.txt
+.vscode/.idea/
+

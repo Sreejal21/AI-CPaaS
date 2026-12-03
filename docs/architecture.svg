@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Arial,sans-serif" font-size="14">
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L9,3 L0,6 z" fill="#444"/></marker></defs>
+<rect width="900" height="420" fill="#fafafa"/>
+<g fill="#e8f0fe" stroke="#3b6fd8" stroke-width="1.5">
+<rect x="20" y="30" width="130" height="60" rx="8"/><rect x="200" y="30" width="150" height="60" rx="8"/>
+<rect x="400" y="30" width="200" height="60" rx="8"/></g>
+<g fill="#e6f4ea" stroke="#2e8b57" stroke-width="1.5">
+<rect x="200" y="150" width="150" height="70" rx="8"/><rect x="400" y="150" width="200" height="70" rx="8"/>
+<rect x="650" y="150" width="210" height="70" rx="8"/></g>
+<g fill="#fff4e5" stroke="#d98200" stroke-width="1.5">
+<rect x="400" y="270" width="200" height="60" rx="8"/><rect x="650" y="270" width="210" height="60" rx="8"/>
+<rect x="650" y="350" width="210" height="50" rx="8"/></g>
+<g text-anchor="middle" fill="#222"><text x="85" y="65">Caller (phone)</text>
+<text x="275" y="55">Asterisk PBX</text><text x="275" y="75" font-size="12">SIP/RTP + AudioSocket</text>
+<text x="500" y="55">Python server (asyncio)</text><text x="500" y="75" font-size="12">src/main.py + CallSession</text>
+<text x="275" y="180">VAD (WebRTC)</text><text x="275" y="200" font-size="12">barge-in + endpointing</text>
+<text x="500" y="180">Faster-Whisper STT</text><text x="500" y="200" font-size="12">live + post-call</text>
+<text x="755" y="180">Gemini API (streaming)</text><text x="755" y="200" font-size="12">reply + MoM</text>
+<text x="500" y="295">Piper TTS</text><text x="500" y="315" font-size="12">sentence-level streaming</text>
+<text x="755" y="295">Agent Router + KB</text><text x="755" y="315" font-size="12">generic / luxury specialist</text>
+<text x="755" y="380">MoM .txt + call .wav</text></g>
+<g stroke="#444" stroke-width="1.6" fill="none" marker-end="url(#a)">
+<path d="M150,60 H200"/><path d="M350,60 H400"/><path d="M500,90 V150"/><path d="M400,185 H350"/>
+<path d="M600,185 H650"/><path d="M755,220 V270"/><path d="M650,300 H600"/><path d="M500,270 V220" /><path d="M450,300 Q330,320 275,95"/>
+<path d="M755,330 V350"/></g>
+</svg>

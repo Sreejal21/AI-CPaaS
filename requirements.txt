@@ -1,0 +1,8 @@
+# Python 3.10 or 3.11 recommended (piper-tts 1.2.0 wheels)
+google-genai>=1.0.0
+faster-whisper>=1.0.3
+piper-tts==1.2.0
+webrtcvad-wheels>=2.0.10
+numpy>=1.24,<2.0
+python-dotenv>=1.0
+sounddevice>=0.4.6   # only needed for scripts/mic_call.py

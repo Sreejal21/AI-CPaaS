@@ -1,0 +1,39 @@
+{
+  "_note": "SAMPLE DEMO DATA for the hackathon. Not real inventory or prices.",
+  "company": "Skyline Estates",
+  "ncr_cities": ["Noida", "Greater Noida", "Gurgaon"],
+  "general": {
+    "site_visits": "Free site visits are available Monday to Sunday, 10 AM to 7 PM, with complimentary pick-up within Delhi NCR.",
+    "rera": "All projects are RERA registered.",
+    "payment": "Construction-linked and flexi payment plans are available, and home loans are tied up with major banks."
+  },
+  "projects": [
+    {"name": "Skyline Greens", "city": "Noida", "locality": "Sector 150", "type": "apartment", "bhk": [3, 4],
+     "price_cr": [1.6, 3.2], "size_sqft": "1650 to 2900", "possession": "December 2027", "tier": "premium",
+     "highlights": ["golf-facing towers", "large clubhouse", "90 percent open green area"]},
+    {"name": "Skyline Aura", "city": "Noida", "locality": "Sector 137", "type": "apartment", "bhk": [2, 3],
+     "price_cr": [0.85, 1.6], "size_sqft": "1100 to 1750", "possession": "ready to move",
+     "tier": "standard", "highlights": ["metro 5 minutes away", "ready to move", "school and mall nearby"]},
+    {"name": "Skyline Meadows", "city": "Noida", "locality": "Sector 124", "type": "villa", "bhk": [4],
+     "price_cr": [4.2, 6.5], "size_sqft": "3200 to 4200", "possession": "June 2028", "tier": "premium",
+     "highlights": ["gated villa community", "private garden", "smart-home ready"]},
+    {"name": "Skyline Enclave Plots", "city": "Greater Noida", "locality": "Yamuna Expressway", "type": "plot",
+     "bhk": [], "price_cr": [0.55, 1.8], "size_sqft": "200 to 500 square yards", "possession": "immediate registry",
+     "tier": "standard", "highlights": ["wide roads", "near the Jewar airport corridor", "gated township"]},
+    {"name": "Skyline Heights", "city": "Gurgaon", "locality": "Golf Course Extension Road", "type": "apartment",
+     "bhk": [3, 4], "price_cr": [2.4, 4.6], "size_sqft": "1900 to 3100", "possession": "March 2028",
+     "tier": "premium", "highlights": ["rooftop sky lounge", "ample parking", "close to Cyber City"]},
+    {"name": "Skyline Nest", "city": "Gurgaon", "locality": "Sohna Road", "type": "apartment", "bhk": [2, 3],
+     "price_cr": [0.95, 1.7], "size_sqft": "1050 to 1600", "possession": "ready to move",
+     "tier": "standard", "highlights": ["ready to move", "affordable", "good connectivity"]},
+    {"name": "Skyline Palms", "city": "Gurgaon", "locality": "Sector 63A", "type": "villa", "bhk": [4, 5],
+     "price_cr": [6.8, 11.0], "size_sqft": "4500 to 6500", "possession": "September 2028", "tier": "luxury",
+     "highlights": ["ultra-luxury villas", "private pool option", "concierge service"]},
+    {"name": "Skyline Crown", "city": "Gurgaon", "locality": "Golf Course Road", "type": "penthouse", "bhk": [4, 5],
+     "price_cr": [9.5, 18.0], "size_sqft": "5200 to 8000", "possession": "December 2028", "tier": "luxury",
+     "highlights": ["sky penthouses", "private terrace", "dedicated lifts and valet"]},
+    {"name": "Skyline Gomti Residency", "city": "Lucknow", "locality": "Gomti Nagar Extension", "type": "apartment",
+     "bhk": [2, 3, 4], "price_cr": [0.7, 1.9], "size_sqft": "1100 to 2400", "possession": "June 2027",
+     "tier": "standard", "highlights": ["riverside", "gated community", "large clubhouse"]}
+  ]
+}

@@ -4,6 +4,9 @@ An AI-powered voice assistant designed to automate real-estate customer interact
 
 The platform combines Speech-to-Text (STT), Large Language Models (LLMs), and Text-to-Speech (TTS) to create an interactive voice-based customer engagement experience.
 
+## PROJECT DEMO
+[link : https://youtu.be/dlQPYaiK06U ]
+
 ## 🚀 Features
 
 - **AI-Powered Voice Conversations:** Natural, interactive conversations with customers using Google Gemini.
@@ -247,19 +250,6 @@ The local microphone workflow can be used to test the application without config
 - Improved conversation memory and follow-up workflows
 - Enhanced error handling and call analytics
 - Integration with live property inventory systems
-
-## 🔐 Security Notes
-
-- Keep API keys and credentials in environment variables.
-- Do not upload `.env` files to GitHub.
-- Avoid committing private recordings or customer transcripts.
-- Use anonymized data when sharing demo reports.
-
-## 👨‍💻 Author
-
-**Your Name**
-
-B.Tech Student | Software Development | AI Applications
 
 ## 📄 License
 
